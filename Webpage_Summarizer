@@ -1,5 +1,0 @@
-Similar to chatgpt or other online llm chat models - 
-Built a webpage to allow user to key in their desired webpage url
-and once they submit it,
-the  webpage_summarizer produces the summary from the webpage without 
-letting the user read the whole content all by themselves.
